@@ -1,0 +1,44 @@
+[
+  {
+    "id": "debutant",
+    "name": "Nouveau Résistant",
+    "description": "A commencé la démarche NIRD",
+    "icon": "shield",
+    "color": "blue"
+  },
+  {
+    "id": "transition",
+    "name": "Village en Transition",
+    "description": "En train de migrer vers le libre",
+    "icon": "swords",
+    "color": "yellow"
+  },
+  {
+    "id": "pionnier",
+    "name": "Pionnier NIRD",
+    "description": "Premier établissement de la région",
+    "icon": "crown",
+    "color": "purple"
+  },
+  {
+    "id": "economie",
+    "name": "Maître de l'Économie",
+    "description": "Économies réalisées > 10 000€",
+    "icon": "coins",
+    "color": "green"
+  },
+  {
+    "id": "ecologie",
+    "name": "Guerrier Écologique",
+    "description": "Réduction significative des déchets",
+    "icon": "leaf",
+    "color": "emerald"
+  },
+  {
+    "id": "pedagogie",
+    "name": "Maître Pédagogue",
+    "description": "Formation active des équipes",
+    "icon": "book",
+    "color": "indigo"
+  }
+]

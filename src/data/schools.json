@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Lycée Carnot",
+    "city": "Bruay-la-Buissière",
+    "department": "62",
+    "score": 85,
+    "badges": ["pionnier", "economie", "ecologie"],
+    "description": "Premier établissement NIRD, passage de 50 postes sous Linux",
+    "dateJoined": "2023-09-01"
+  },
+  {
+    "id": 2,
+    "name": "Collège Victor Hugo",
+    "city": "Lille",
+    "department": "59",
+    "score": 72,
+    "badges": ["transition", "pedagogie"],
+    "description": "Migration progressive vers LibreOffice et Nextcloud",
+    "dateJoined": "2024-01-15"
+  },
+  {
+    "id": 3,
+    "name": "École Jules Ferry",
+    "city": "Arras",
+    "department": "62",
+    "score": 68,
+    "badges": ["economie", "transition"],
+    "description": "Mise en place de serveurs locaux pour les données",
+    "dateJoined": "2024-02-20"
+  },
+  {
+    "id": 4,
+    "name": "Lycée Jean Moulin",
+    "city": "Béthune",
+    "department": "62",
+    "score": 45,
+    "badges": ["debutant"],
+    "description": "Début de la démarche NIRD avec diagnostic complet",
+    "dateJoined": "2024-10-10"
+  },
+  {
+    "id": 5,
+    "name": "Collège Paul Eluard",
+    "city": "Lens",
+    "department": "62",
+    "score": 78,
+    "badges": ["ecologie", "pedagogie"],
+    "description": "Programme de réparation et réemploi du matériel",
+    "dateJoined": "2023-11-05"
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "category": "Bureautique",
+    "proprietary": "Microsoft Office",
+    "alternative": "LibreOffice",
+    "description": "Suite bureautique complète et compatible",
+    "difficulty": "facile",
+    "potentialScore": 15,
+    "tutorial": {
+      "title": "Passer à LibreOffice",
+      "steps": [
+        "Télécharger LibreOffice depuis le site officiel",
+        "Installer sur les postes pilotes",
+        "Former les utilisateurs aux différences",
+        "Migrer les documents existants",
+        "Déployer sur tous les postes"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "category": "Système d'exploitation",
+    "proprietary": "Windows 10/11",
+    "alternative": "Linux Mint / Ubuntu",
+    "description": "OS libre, stable et sécurisé",
+    "difficulty": "moyen",
+    "potentialScore": 20,
+    "tutorial": {
+      "title": "Tester Linux sur vos machines",
+      "steps": [
+        "Créer une clé USB live de Linux Mint",
+        "Démarrer sur la clé USB sans installer",
+        "Tester les applications principales",
+        "Vérifier la compatibilité matérielle",
+        "Installer en dual-boot si satisfait"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "category": "Stockage",
+    "proprietary": "Google Drive / OneDrive",
+    "alternative": "Nextcloud",
+    "description": "Cloud auto-hébergé et sécurisé",
+    "difficulty": "moyen",
+    "potentialScore": 18,
+    "tutorial": {
+      "title": "Déployer Nextcloud",
+      "steps": [
+        "Choisir un serveur (local ou VPS)",
+        "Installer Nextcloud",
+        "Configurer les utilisateurs et groupes",
+        "Installer les applications mobiles",
+        "Former les équipes au partage"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "category": "Visioconférence",
+    "proprietary": "Zoom / Teams",
+    "alternative": "BigBlueButton",
+    "description": "Solution libre pour l'enseignement",
+    "difficulty": "difficile",
+    "potentialScore": 12,
+    "tutorial": {
+      "title": "Mettre en place BigBlueButton",
+      "steps": [
+        "Vérifier les prérequis serveur",
+        "Installer BigBlueButton",
+        "Configurer les salles virtuelles",
+        "Tester avec quelques classes",
+        "Former les enseignants"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "category": "Navigation",
+    "proprietary": "Chrome",
+    "alternative": "Firefox",
+    "description": "Navigateur respectueux de la vie privée",
+    "difficulty": "facile",
+    "potentialScore": 8,
+    "tutorial": {
+      "title": "Adopter Firefox",
+      "steps": [
+        "Télécharger Firefox",
+        "Importer les favoris depuis Chrome",
+        "Installer les extensions essentielles",
+        "Configurer la page d'accueil",
+        "Former à l'utilisation"
+      ]
+    }
+  }
+]
